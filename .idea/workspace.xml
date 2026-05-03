@@ -4,37 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c81cfbe9-7aca-4f6d-812b-483a0bb6bbcd" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/Python_Practice.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/1.Intro/FIRST_PROGRAM.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/1.Intro/INTRO.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/1.Intro/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/2.Variables,DatatypesAndComments/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/2.Variables,DatatypesAndComments/main.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/3.ComplexDatatypes/1.stringOps.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/3.ComplexDatatypes/2.listOps.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/3.ComplexDatatypes/3.tupleOps.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/3.ComplexDatatypes/4.setOps.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/3.ComplexDatatypes/5.dictOps.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/3.ComplexDatatypes/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ConditionalStatements/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ConditionalStatements/main.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Loops/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Loops/dowhile_loop.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Loops/for_loop.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Loops/while_loop.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Projects/BankManagement/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Projects/BankManagement/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Projects/CRUD_Ops_On_File/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Projects/CRUD_Ops_On_File/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-    </list>
+    <list default="true" id="c81cfbe9-7aca-4f6d-812b-483a0bb6bbcd" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -71,7 +41,7 @@
     "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "settings.editor.selected.configurable": "preferences.editor"
   }
