@@ -1,0 +1,120 @@
+# =========================
+# OS / Editor Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Python Backend
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+.venv/
+venv/
+env/
+
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Environment Variables / Secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================
+# Node / Frontend
+# =========================
+node_modules/
+dist/
+build/
+.next/
+out/
+coverage/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Java (if sample projects used)
+# =========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+.mvn/
+
+# =========================
+# Database
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# MySQL dumps / exports
+*.sql
+
+# =========================
+# AI / Models
+# =========================
+models/
+checkpoints/
+outputs/
+runs/
+wandb/
+mlruns/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# datasets (large/raw/private)
+datasets/raw/
+datasets/processed/
+uploads/
+
+# Generated Docs / Reports
+generated/
+exports/
+reports/
+
+# Temp Files
+tmp/
+temp/
+.cache/
+
+# =========================
+# Docker
+# =========================
+*.pid
+docker-data/
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.tmp
